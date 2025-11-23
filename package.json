@@ -1,0 +1,13 @@
+{
+  "name": "scrapper",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "fs-extra": "^11.3.2",
+    "mongodb": "^6.20.0",
+    "node-fetch": "^3.3.2",
+    "puppeteer": "^24.22.0"
+  }
+}
